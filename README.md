@@ -1,36 +1,36 @@
 ### Hi, I'm Tsao De-Wei 👋
 
-**Technical AI PM / Solution Architect** — non-engineering background, shipping production AI systems through agentic engineering.
+**Game designer who builds a playable prototype first.** 4+ years at a game studio, from 3D animator to game designer. I write the design doc and build the prototype with AI at the same time, play it, and hand it to the team once it's fun.
 
 📂 [**lbdog.uk**](https://lbdog.uk) · 📍 Taipei · 🌏 Open to remote · ✉️ zx2241384@gmail.com
 
 ---
 
-#### 🚀 Currently building
+#### 🎮 Contrabay: my latest game
 
-- 🧠 **Brain** — Private production knowledge system. MCP server + hybrid search (FTS5 + dense embedding) + memory layer + Telegram bot. Running 24/7 for 14 months, daily-driven.
-- 🐱 **Bibo** — Companion AI assistant. Phase 1: persona & character design complete.
+[![Contrabay's 3D table](https://raw.githubusercontent.com/zx22413/black-market-guild/main/docs/retrospective/img/hero.jpg)](https://contrabay.lbdog.uk/?lang=en)
 
-#### 📦 Open source — extracted from Brain
+A four-player strategy game about shipping, smuggling and reading your rivals. I took it from a blank repo to launch in 66 days: rules, bot balance simulations, 3D art in Blender, UI and online rooms. It runs in the browser, with English and Chinese UI, and bots fill empty seats.
 
-Modules battle-tested in production, released standalone:
+- ▶️ **Play**: [contrabay.lbdog.uk](https://contrabay.lbdog.uk/?lang=en)
+- 📝 **Design story** (in Chinese): [lbdog.uk/contrabay](https://lbdog.uk/contrabay)
+- 💻 **Source**: [black-market-guild](https://github.com/zx22413/black-market-guild)
 
-| Repo | What | Why |
-|---|---|---|
-| [mcp-fts5-starter](https://github.com/zx22413/mcp-fts5-starter) | Drop-in MCP server template | ~300 LOC · no vector DB · runs on a Pi |
-| [mcp-fts5-starter-gemini](https://github.com/zx22413/mcp-fts5-starter-gemini) | Hybrid retrieval plugin | BM25 + Gemini embeddings |
-| [forget-rag](https://github.com/zx22413/forget-rag) | Forgetting layer for RAG | Heat decay + L1/L2/L3 tiered storage |
-| [smart-restart](https://github.com/zx22413/smart-restart) | Smart restart decider | Don't restart your whole stack on every git push |
+#### 🕹️ Other games
 
-#### 🎨 Claude Code ecosystem
+- **Motion games at the studio**: games played with a six-axis wristband. I write the design doc, build a Unity prototype with AI to test the feel, then finalise the doc for engineering. Two titles shipped. ([How I work](https://lbdog.uk/motion-games), in Chinese)
+- **Beat Slash**: a rhythm slasher you play with a wristband, built from research to playable in about a week. ([Dev story](https://lbdog.uk/beat-slash), in Chinese)
 
-- [claude-ui-designer](https://github.com/zx22413/claude-ui-designer) — Plug-and-play UI design agent with 58+ real-world design systems
+#### 🛠️ Tools behind the prototypes
 
-#### 🔗 Links
+I can prototype alone because of an AI workflow I built for myself. Some pieces are open source:
 
-- 📂 Portfolio: [lbdog.uk](https://lbdog.uk)
-- ⭐ Flagship case study: [MCP Monitoring Retrospective](https://lbdog.uk/mcp-retrospective) — *"Assumed. Deployed. Audited. Killed."*
-- ✉️ zx2241384@gmail.com
+| Repo | What |
+|---|---|
+| [mcp-fts5-starter](https://github.com/zx22413/mcp-fts5-starter) | Drop-in MCP server template, no vector DB, runs on a Pi |
+| [mcp-fts5-starter-gemini](https://github.com/zx22413/mcp-fts5-starter-gemini) | Hybrid retrieval plugin: BM25 + Gemini embeddings |
+| [forget-rag](https://github.com/zx22413/forget-rag) | Forgetting layer for RAG: heat decay + tiered storage |
+| [smart-restart](https://github.com/zx22413/smart-restart) | Decides what to restart after a git push |
 
 ---
 
@@ -41,36 +41,34 @@ Modules battle-tested in production, released standalone:
 
 ### 嗨，我是曹德偉
 
-**Technical AI PM / Solution Architect** — 非工程背景，透過 AI agent 協作交付 production 級 AI 系統。
+**遊戲企劃，習慣先把想法做成能玩的原型。** 我在遊戲公司待了四年多，從 3D 動畫師做到遊戲企劃。寫企劃書的同時，我會用 AI 把原型做出來，自己玩過、確定好玩，才交給團隊。
 
 📂 [**lbdog.uk**](https://lbdog.uk) · 📍 台北 · 🌏 接受遠端 · ✉️ zx2241384@gmail.com
 
 ---
 
-#### 🚀 目前在做
+#### 🎮 暗潮商戰 Contrabay
 
-- 🧠 **Brain** — 私人 production 知識系統。MCP server + 混合搜尋（FTS5 + 向量）+ 記憶層 + Telegram bot。24/7 運作 14 個月、每天使用。
-- 🐱 **Bibo** — 陪伴型 AI 助理。Phase 1：人格與角色設計完成。
+四人的航運、黑市交易與心理博弈策略遊戲。我一個人帶著 AI，66 天把規則、平衡模擬、Blender 3D 美術、介面和連線做到上線。網頁打開就能玩，有中英文介面，人不夠由 Bot 補位。
 
-#### 📦 開源模組（從 Brain 抽出）
+- ▶️ **直接玩**：[contrabay.lbdog.uk](https://contrabay.lbdog.uk)
+- 📝 **設計過程**：[lbdog.uk/contrabay](https://lbdog.uk/contrabay)
+- 💻 **原始碼**：[black-market-guild](https://github.com/zx22413/black-market-guild)
 
-在 Brain 系統內實戰驗證後，獨立釋出：
+#### 🕹️ 其他遊戲
 
-| 專案 | 用途 | 解決的問題 |
-|---|---|---|
-| [mcp-fts5-starter](https://github.com/zx22413/mcp-fts5-starter) | MCP server 模板 | ~300 行、不用 vector DB、樹莓派跑得動 |
-| [mcp-fts5-starter-gemini](https://github.com/zx22413/mcp-fts5-starter-gemini) | 混合搜尋 plugin | BM25 + Gemini embedding |
-| [forget-rag](https://github.com/zx22413/forget-rag) | RAG 遺忘層 | Heat decay + L1/L2/L3 三層儲存 |
-| [smart-restart](https://github.com/zx22413/smart-restart) | Python service 重啟決策器 | git push 不該重啟整個 stack |
+- **公司的體感遊戲**：戴手環玩的體感遊戲。我寫企劃書，用 AI 做 Unity 原型試玩，確定好玩才定版交給 RD，已有兩款上線。（[做法說明](https://lbdog.uk/motion-games)）
+- **Beat Slash**：戴手環玩的節奏揮砍，一個人大約一週從調研做到能玩。（[開發過程](https://lbdog.uk/beat-slash)）
 
-#### 🎨 Claude Code 生態
+#### 🛠️ 支撐我一個人做原型的工具
 
-- [claude-ui-designer](https://github.com/zx22413/claude-ui-designer) — 58+ 真實世界設計系統的 UI design plugin
+能一個人做原型，靠的是一套自己搭的 AI 工作流，其中幾個模組開源了：
 
-#### 🔗 連結
-
-- 📂 Portfolio：[lbdog.uk](https://lbdog.uk)
-- ⭐ 旗艦個案：[MCP 監控 Retrospective](https://lbdog.uk/mcp-retrospective) — *「假設。部署。稽核。砍掉。」*
-- ✉️ zx2241384@gmail.com
+| 專案 | 用途 |
+|---|---|
+| [mcp-fts5-starter](https://github.com/zx22413/mcp-fts5-starter) | MCP server 模板，不用 vector DB，樹莓派跑得動 |
+| [mcp-fts5-starter-gemini](https://github.com/zx22413/mcp-fts5-starter-gemini) | 混合搜尋 plugin：BM25 + Gemini embedding |
+| [forget-rag](https://github.com/zx22413/forget-rag) | RAG 遺忘層：熱度衰減 + 分層儲存 |
+| [smart-restart](https://github.com/zx22413/smart-restart) | git push 之後判斷哪些服務要重啟 |
 
 </details>
